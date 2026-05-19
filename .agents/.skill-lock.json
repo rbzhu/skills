@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "skills": {
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-03-19T05:04:23.355Z",
+      "updatedAt": "2026-03-19T05:04:23.355Z"
+    },
+    "ppt-creator": {
+      "source": "daymade/claude-code-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daymade/claude-code-skills.git",
+      "skillPath": "ppt-creator/SKILL.md",
+      "skillFolderHash": "a67f66172b507f0a741e8a72156254d8553e03d8",
+      "pluginName": "ppt-creator",
+      "installedAt": "2026-03-19T05:10:18.289Z",
+      "updatedAt": "2026-03-19T05:10:18.289Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "warp"
+  ]
+}
